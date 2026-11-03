@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    height: 100svh;
+    background-color: #1F2937;
+}
+
+main{
+    padding: 50px;
+    position: relative;
+}
+
+h1{
+    font-size: 40pt;
+    color: white;
+}
+
+p{
+    font-size: 15pt;
+    color: #D5D4D8;
+}
+
+.greenish{
+    color: #4ADF86;
+}
+
+.primary-button{
+    padding: 10px 15px;
+    background-color: #10B981;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    border: 1px solid #10B981;
+    
+    &:hover{
+        border: 1px solid white;
+    }
+}
+
+hr{
+    margin: 2rem 0;
+    color: #2F3E53;
+}
+
+.password-container{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+.password-box{
+    width: 200px;
+    height: 30px;
+    padding: 10px 15px;
+    background-color: #273549;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    p{
+        font-size: 12pt;
+        color: #55F991;
+    }
+}
+
+#clipboard-feedback{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 10pt;
+    color: white;
+    background-color: #10B981;
+}
