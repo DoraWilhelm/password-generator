@@ -15,3 +15,7 @@ Eine schlanke Webanwendung auf Basis von Vanilla JavaScript, HTML und CSS, die a
 ```bash
 yarn install
 yarn dev
+```
+
+## Kontext
+Entstanden im Rahmen meiner Weiterbildung über den Scrimba Fullstack-Kurs zur Vertiefung von DOM-Manipulation, Browser-APIs und sauberem Vanilla JavaScript.
