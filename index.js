@@ -13,7 +13,7 @@ function generatePasswords(){
 }
 
 function randomizePassword(){
-    password = ""
+    let password = ""
     for (let i = 0; i < 15; i++){
         let randomizer = Math.floor(Math.random()* 91);
         password += characters[randomizer]
@@ -22,7 +22,6 @@ function randomizePassword(){
 }
 passwordOneEL.addEventListener("click", function() {
     let text = passwordOneEL.textContent;
-    console.log(text),
     navigator.clipboard.writeText(text);
     feedback.textContent="Erfolgreich kopiert"
     setTimeout(() => { feedback.textContent = ""; }, 2000);
@@ -30,7 +29,6 @@ passwordOneEL.addEventListener("click", function() {
 
 passwordTwoEL.addEventListener("click", function() {
     let text = passwordTwoEL.textContent;
-    console.log(text),
     navigator.clipboard.writeText(text);
     feedback.textContent="Erfolgreich kopiert";
     setTimeout(() => { feedback.textContent = ""; }, 2000);
