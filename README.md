@@ -1,19 +1,17 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# Password Generator
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+Eine schlanke Webanwendung auf Basis von Vanilla JavaScript, HTML und CSS, die auf Knopfdruck zwei zufällige 15-stellige Passwörter erzeugt und per Klick direkt in die Zwischenablage kopiert.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+## Funktionen
+- Gleichzeitige Generierung von zwei zufälligen 15-stelligen Passwörtern
+- Zeichenpool aus Groß- und Kleinbuchstaben, Zahlen sowie Sonderzeichen
+- Kopieren eines ausgewählten Passworts per Klick (`navigator.clipboard`) inklusive visueller Bestätigung
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## Tech Stack
+- Vanilla JavaScript (ES6+), HTML5, CSS3
+- Vite
 
-Happy Coding!
+## Lokales Setup
+```bash
+yarn install
+yarn dev
